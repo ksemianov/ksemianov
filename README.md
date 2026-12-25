@@ -14,4 +14,4 @@ At Voxist, I built tools that interview experts in multiple languages and let te
 - [When a 9B model uses less memory than an 8B model](https://semianov.com/articles/the-cost-of-attention)
 <!-- BLOG-POST-LIST:END -->
 
-[contact@semianov.com](mailto:contact@semianov.com) · [Blog](https://ksemianov.github.io/) · [LinkedIn](https://www.linkedin.com/in/konstantin-semianov/) · [X](https://x.com/KSemianov) · [Google Scholar](https://scholar.google.com/citations?user=r4ilDloAAAAJ)
+[contact@semianov.com](mailto:contact@semianov.com) · [Blog](https://semianov.com/) · [LinkedIn](https://www.linkedin.com/in/konstantin-semianov/) · [X](https://x.com/KSemianov) · [Google Scholar](https://scholar.google.com/citations?user=r4ilDloAAAAJ)
