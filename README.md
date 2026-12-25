@@ -9,9 +9,9 @@ At Voxist, I built tools that interview experts in multiple languages and let te
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
-- [Reusing build caches across Git worktrees](https://ksemianov.github.io/articles/copy-on-write-build-caches)
-- [When a 9B model uses less memory than an 8B model](https://ksemianov.github.io/articles/the-cost-of-attention)
-- [How to split work between an LLM and deterministic code](https://ksemianov.github.io/articles/what-should-an-llm-decide)
+- [When I’d pick a 5-bit model over a 4-bit one](https://semianov.com/articles/local-llm-quantization)
+- [Reusing build caches across Git worktrees](https://semianov.com/articles/copy-on-write-build-caches)
+- [When a 9B model uses less memory than an 8B model](https://semianov.com/articles/the-cost-of-attention)
 <!-- BLOG-POST-LIST:END -->
 
 [contact@semianov.com](mailto:contact@semianov.com) · [Blog](https://ksemianov.github.io/) · [LinkedIn](https://www.linkedin.com/in/konstantin-semianov/) · [X](https://x.com/KSemianov) · [Google Scholar](https://scholar.google.com/citations?user=r4ilDloAAAAJ)
