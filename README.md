@@ -14,4 +14,4 @@ At Voxist, I built tools that interview experts in multiple languages and let te
 - [How to split work between an LLM and deterministic code](https://ksemianov.github.io/articles/what-should-an-llm-decide)
 <!-- BLOG-POST-LIST:END -->
 
-[Blog](https://ksemianov.github.io/) · [LinkedIn](https://www.linkedin.com/in/konstantin-semianov/) · [X](https://x.com/KSemianov) · [Google Scholar](https://scholar.google.com/citations?user=r4ilDloAAAAJ)
+[contact@semianov.com](mailto:contact@semianov.com) · [Blog](https://ksemianov.github.io/) · [LinkedIn](https://www.linkedin.com/in/konstantin-semianov/) · [X](https://x.com/KSemianov) · [Google Scholar](https://scholar.google.com/citations?user=r4ilDloAAAAJ)
