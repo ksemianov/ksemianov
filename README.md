@@ -9,9 +9,9 @@ At Voxist, I built tools that interview experts in multiple languages and let te
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+- [The slower model finished first](https://semianov.com/articles/slower-model-finished-first)
 - [What took me a month now takes 8 minutes](https://semianov.com/articles/patchmatch)
 - [When I’d pick a 5-bit model over a 4-bit one](https://semianov.com/articles/local-llm-quantization)
-- [Reusing build caches across Git worktrees](https://semianov.com/articles/copy-on-write-build-caches)
 <!-- BLOG-POST-LIST:END -->
 
 [contact@semianov.com](mailto:contact@semianov.com) · [Blog](https://semianov.com/) · [LinkedIn](https://www.linkedin.com/in/konstantin-semianov/) · [X](https://x.com/KSemianov) · [Google Scholar](https://scholar.google.com/citations?user=r4ilDloAAAAJ)
